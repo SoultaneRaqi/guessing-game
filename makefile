@@ -1,5 +1,9 @@
 README.md: guessinggame.sh
-	@echo "# Guessing Game" > README.md
+	@echo "---" > README.md
+	@echo "permalink: /" >> README.md
+	@echo "---" >> README.md
+	@echo "" >> README.md
+	@echo "# Guessing Game" >> README.md
 	@echo "" >> README.md
 	@echo "A small Bash game: guess the number of files in the current directory." >> README.md
 	@echo "" >> README.md
